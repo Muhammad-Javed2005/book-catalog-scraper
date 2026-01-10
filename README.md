@@ -5,14 +5,14 @@
 ![Libraries](https://img.shields.io/badge/Libraries-Requests,BeautifulSoup,Pandas-yellow)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
-## 📚 Overview
+##  Overview
 
 Book Catalog Scraper is a professional tool for collecting and
 organizing book details from **Books to Scrape**.\
 It automatically extracts data, cleans it, and exports files in **CSV,
 JSON, and Excel** formats.
 
-## ✨ Features
+##  Features
 
 -   Scrape book title, price, rating, and availability
 -   Data cleaning and preprocessing
@@ -20,7 +20,7 @@ JSON, and Excel** formats.
 -   Well-structured Python script
 -   Beginner‑friendly project for web scraping practice
 
-## 🗂 Repository Contents
+##  Repository Contents
 
 -   `book_to_scrape.py` -- Main scraping code\
 -   `books_data.csv` -- Scraped data in CSV\
@@ -28,7 +28,7 @@ JSON, and Excel** formats.
 -   `books_data.xlsx` -- Scraped data in Excel\
 -   `requirmemt.txt` -- Required libraries list
 
-## 🔧 Requirements
+##  Requirements
 
 -   Python 3.11+
 -   Libraries:
@@ -42,7 +42,7 @@ Install dependencies:
 pip install -r requirmemt.txt
 ```
 
-## ▶️ How to Run
+##  How to Run
 
 ``` bash
 python book_to_scrape.py
@@ -50,22 +50,22 @@ python book_to_scrape.py
 
 Output files will be automatically generated in the project folder.
 
-## 📝 Output Format
+##  Output Format
 
 Each book record includes: - Title\
 - Price\
 - Rating\
 - Availability
 
-## 👤 Author
+##  Author
 
 **Muhammad Javed**
 
-## 🤝 Contributions
+##  Contributions
 
 Contributions and suggestions are welcome.
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License.
 
